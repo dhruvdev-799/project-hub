@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local test workspace
+e2e/
+
+# Generated builds
+client/build/
+server/build/
+dist/
+coverage/
+
+# Local uploads, dev emails and user data
+server/uploads/
+uploads/
+server/.dev-mail/
+.dev-mail/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local editor settings
+.vscode/
+.idea/
